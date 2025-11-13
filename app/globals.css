@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-f1-black text-white;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-f1-red hover:bg-red-700 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-f1-darkGray hover:bg-gray-700 text-white font-bold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-f1-darkGray rounded-lg p-6 border border-gray-700 hover:border-f1-red transition-colors duration-200;
+  }
+}
+
+/* Racing-inspired gradient */
+.racing-gradient {
+  background: linear-gradient(135deg, #E10600 0%, #15151E 100%);
+}
+
+/* Racing stripe effect */
+.racing-stripe {
+  position: relative;
+}
+
+.racing-stripe::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: #E10600;
+}
+
